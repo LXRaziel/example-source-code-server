@@ -10,4 +10,5 @@ updated: 2026-12-04
 
 ## 2026
 
+- 2026-12-04: [[2026-12-04-build-example-server|Build the Example Server]]
 - 2026-12-04: [[2026-12-04-plan-example-app|Plan the Example Application]]
