@@ -19,7 +19,7 @@ Two workflows in `.github/workflows/`.
 
 | Path | Role |
 |------|------|
-| `.github/workflows/checks.yml` | On push to `master` and every pull request: `npm ci`, `npm run typecheck`, `npm test` on Node 22. |
+| `.github/workflows/checks.yml` | On push to `master` and every pull request: `npm ci`, `npm run typecheck`, `npm test` on Node 22. It checks out with plain `git init --object-format=sha256`, because the repository uses SHA-256 object names and `actions/checkout` cannot fetch them. |
 | `.github/workflows/release-sync.yml` | On `release: published` and `workflow_dispatch`: `POST {SERVER_URL}/api/sync` with `Authorization: Bearer $ORG_TOKEN`. |
 
 ## Key Concepts
