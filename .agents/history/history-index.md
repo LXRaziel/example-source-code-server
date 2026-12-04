@@ -10,6 +10,7 @@ updated: 2026-12-04
 
 ## 2026
 
+- 2026-12-04: [[2026-12-04-release-1-0-0|Release 1.0.0]]
 - 2026-12-04: [[2026-12-04-add-release-sync-ci|Add Release Sync CI]]
 - 2026-12-04: [[2026-12-04-build-example-server|Build the Example Server]]
 - 2026-12-04: [[2026-12-04-plan-example-app|Plan the Example Application]]

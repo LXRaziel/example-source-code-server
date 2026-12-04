@@ -27,6 +27,7 @@ Example Express server written in TypeScript that shows how a program sold on LX
 | `test/` | Test suites. |
 | `.github/workflows/` | Checks and release sync CI. |
 | `.env.example` | Environment variables the server reads. |
+| `wiki/logs/` | Changelog per release (`wiki/logs/{major}/{minor}/{patch}/CHANGELOG.md`). |
 | `README.md` | Human-facing overview. |
 
 ## Key Boundaries
