@@ -30,7 +30,9 @@ npm start              # http://localhost:4000
   whether a newer release exists. `GET /status` returns both checks as JSON.
 - **Update:** `npm run update` sends the Git blob hash of every file to
   `POST /api/update/source_code` and writes only the files that changed. Restart after.
-- **Release sync:** see `.github/workflows/release-sync.yml`.
+- **Release sync:** when a release is published, `.github/workflows/release-sync.yml`
+  calls `POST /api/sync` with the `SERVER_URL` and `ORG_TOKEN` repository secrets
+  (variables `ORG_SLUG` and `REPO_SLUG` default to the GitHub names).
 
 ## Test
 
