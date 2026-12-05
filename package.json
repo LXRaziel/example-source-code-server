@@ -1,6 +1,6 @@
 {
   "name": "example-source-code-server",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Example Express server that verifies its license, checks its version and updates its source code through LXRaziel.",
   "license": "MIT",
