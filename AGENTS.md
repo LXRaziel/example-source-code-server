@@ -25,6 +25,7 @@ Example Express server written in TypeScript that shows how a program sold on LX
 |------|---------|
 | `src/` | The server, one responsibility per file. |
 | `test/` | Test suites. |
+| `.github/workflows/` | Checks and release sync CI. |
 | `.env.example` | Environment variables the server reads. |
 | `README.md` | Human-facing overview. |
 
@@ -36,12 +37,14 @@ Example Express server written in TypeScript that shows how a program sold on LX
 
 - [Application Structure](.agents/app/app-structure.md): files, request flow and invariants.
 - [LXRaziel Integration](.agents/app/lxraziel-integration.md): endpoints called and fields used.
+- [Release Sync Pipeline](.agents/ci/release-sync.md): workflows, secrets and the sync call.
 
 ## Skills
 
 - [Run the Server](.agents/skills/app/run-the-server.md): start it locally.
 - [Update Source Code](.agents/skills/app/update-source-code.md): `npm run update`.
 - [Run Tests](.agents/skills/app/run-tests.md): type check and tests.
+- [Set Up Release Sync](.agents/skills/ci/set-up-release-sync.md): secrets, variables and a first run.
 - [Maintain Agent Docs](.agents/skills/agent-docs/maintain-agent-docs.md): how to keep `AGENTS.md` and `.agents/` current after any change.
 
 ## State and History
